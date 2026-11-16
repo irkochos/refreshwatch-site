@@ -12,7 +12,7 @@
     <meta property="og:title" content="Support and FAQ – RefreshWatch">
     <meta property="og:description" content="Help for RefreshWatch: getting started, site access, chrome:// pages, timers after an update, phone alerts, missing alerts, and how to delete your data.">
     <meta property="og:url" content="https://refreshwatch.com/support.html">
-    <meta property="og:image" content="https://refreshwatch.com/img/screenshot-1.png">
+    <meta property="og:image" content="https://refreshwatch.com/img/screenshot-5.png">
     <link rel="canonical" href="https://refreshwatch.com/support.html">
     <link rel="icon" href="icon.svg" type="image/svg+xml">
     <link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
@@ -68,6 +68,21 @@
             <details>
               <summary>Why does it ask for access to a site?</summary>
               <div><p>Plain auto refresh doesn't need it. Reading the page to spot changes, clicking a button after reload, keeping the scroll position and saved rules do, so Chrome asks you for that one site when you turn one of them on. If you say no, auto refresh still works without the watch.</p></div>
+            </details>
+            <details>
+              <summary>Is there a keyboard shortcut?</summary>
+              <div><p>Yes. Press <strong>Alt+Shift+R</strong> to start or stop refreshing the current tab. To change the keys, open <code>chrome://extensions/shortcuts</code> in Chrome, find RefreshWatch and set your own.</p></div>
+            </details>
+            <details>
+              <summary>Can I back up my rules or move them to another computer?</summary>
+              <div>
+                <p>Yes. On the options page, use <strong>Export rules</strong> to save your rules to a JSON file, and <strong>Import rules</strong> to load that file again on another computer or after a reinstall. Phone alert destinations are never written to the file, so add them again on the new computer.</p>
+                <p>Chrome gives access to each site separately, and a file can't carry it. Imported rules for sites RefreshWatch has no access to arrive switched off. When you turn one on, Chrome asks you to allow that site.</p>
+              </div>
+            </details>
+            <details>
+              <summary>What happens to a site's access when I delete a rule?</summary>
+              <div><p>When you delete a rule, or change the site it applies to, RefreshWatch gives that site's access back to Chrome if no other rule or setting still uses it. You can also remove access yourself at any time in Chrome's extension settings.</p></div>
             </details>
             <details>
               <summary>Does it work when Chrome is closed or my computer is asleep?</summary>
