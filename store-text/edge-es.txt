@@ -2,30 +2,28 @@ Recarga cualquier pestaña de Edge automáticamente con un temporizador y entér
 
 Úsalo cuando estés esperando algo: que vuelvan a estar disponibles tallas agotadas, la salida a la venta de entradas, una cita libre para el visado, una nueva oferta de empleo, un precio más bajo o un panel que tiene que estar siempre al día.
 
-Novedades de esta versión:
-
-- Alertas al móvil: recibe alertas en tu móvil a través de Discord, Slack, Telegram o ntfy, o de cualquier app que acepte un webhook. Pegas tu propio enlace y RefreshWatch envía la alerta directamente allí. Sin cuenta con nosotros, y nada pasa por nuestros servidores. No tenemos ninguno. Úsalo como notificación de Discord en tu servidor, como alerta de Telegram en tu propio chat o como aviso push de ntfy sin registrarte en nada, y compruébalo con «Enviar prueba».
-- Alerta de bajada de precio: vigila un precio y entérate cuando baje de la cifra que elijas, o cada vez que cambie.
-- Hacer clic tras recargar: pulsa hasta cinco botones después de cada recarga, como «Mes siguiente» y luego «Ver horarios», antes de comprobar la página.
-- Ajustes rápidos: configuraciones de un clic para «Reposición», «Cita», «Entradas», «Bajada de precio» y «Ofertas de empleo».
-
 Gratis, sin versión de pago. Todas estas funciones son gratuitas, sin límite de pestañas ni de reglas:
 
 - Temporizador de recarga para cualquier pestaña: intervalos predefinidos de 5 s, 10 s, 30 s, 1 min, 5 min y 15 min, un intervalo personalizado de 1 segundo a 24 horas o un intervalo aleatorio entre dos valores. Una cuenta atrás en el icono de la barra de herramientas muestra cuándo llega la siguiente recarga.
-- Se detiene cuando tú decides: tras un número de recargas, a una hora concreta o en cuanto ocurra el cambio que estás esperando.
+- Se detiene cuando tú decides: tras un número de recargas, a una hora concreta o en cuanto ocurra el cambio que estás esperando. Cuando una vigilancia coincide, el popup dice qué ha pasado en lugar de la cuenta atrás, como “En stock” apareció, Precio ahora: 119,00 € o Se detuvo a las 14:32.
 - Monitor de páginas: compara el texto visible de toda la página tras cada recarga, o elige un elemento (un precio, un mapa de asientos, una línea de estado) y recibe una alerta solo cuando cambie esa parte.
-- Alerta por palabra clave: recibe un aviso cuando aparezca una palabra o frase, como «En stock», o cuando desaparezca, como «No hay citas disponibles».
+- Alerta por palabra clave: recibe un aviso cuando aparezca una palabra o frase, como «En stock», o cuando desaparezca, como «No hay citas disponibles». La notificación de escritorio, la alerta al móvil y el registro de cambios muestran el texto que rodea a la palabra clave.
+- Alerta de bajada de precio: vigila un precio y entérate cuando baje de la cifra que elijas, o cada vez que cambie. RefreshWatch lee el precio que va junto al símbolo de moneda, así que una cifra como «Ahorra un 20 %» se ignora, y lo muestra tal como está escrito en la página, por ejemplo 119,00 €.
 - Ignora los números que cambian, para que relojes y contadores no provoquen falsas alarmas.
+- Alertas al móvil: recibe alertas en tu móvil a través de Discord, Slack, Telegram o ntfy, o de cualquier app que acepte un webhook. Pegas tu propio enlace y RefreshWatch envía la alerta directamente allí. Compruébalo con «Enviar prueba».
 - Alertas a tu manera: una notificación de escritorio (haz clic en ella para ir a la pestaña), uno de cinco sonidos con volumen ajustable, traer la pestaña al frente y dejar de recargar.
-- Hacer clic en un botón tras recargar: elige un botón de la página y RefreshWatch lo pulsa después de cada recarga, con el retardo que tú decidas.
+- Hacer clic tras recargar: pulsa hasta cinco botones después de cada recarga, como «Mes siguiente» y luego «Ver horarios», con el retardo que tú decidas, antes de comprobar la página. Eliges cada botón en la propia página.
+- Ajustes rápidos: configuraciones de un clic para «Reposición», «Cita», «Entradas», «Bajada de precio» y «Ofertas de empleo».
 - Reglas guardadas: guarda una página como regla (URL exacta, Empieza por o Comodín) y la vigilancia se inicia sola cada vez que abras una página que coincida. Edita, desactiva o elimina reglas en la página de opciones.
+- Atajo de teclado: pulsa Alt+Shift+R para iniciar o detener la recarga de la pestaña actual. Puedes cambiar las teclas en edge://extensions/shortcuts.
+- Exportar e importar: guarda tus reglas en un archivo JSON y vuelve a cargarlas en otro ordenador o tras reinstalar. Los destinos de alertas al móvil nunca van en el archivo. Las reglas importadas de sitios sin acceso llegan desactivadas, y al activar una se te pide ese sitio.
 - Registro de cambios: la página de opciones guarda los últimos 50 cambios, con la hora, la página y el texto de antes y de después, como un precio que pasa de 148,00 € a 119,00 €.
 - Recarga forzada sin caché, recargar solo mientras estás en otra pestaña y mantener la posición de desplazamiento tras cada recarga automática.
 - Disponible en inglés, árabe, alemán, español, francés, japonés, portugués de Brasil, chino simplificado y ruso.
 
 Si buscabas una extensión para actualizar automáticamente una página que además pueda vigilar los cambios de una web, esta es una sola herramienta para ambas cosas: una forma sencilla de recargar una página automáticamente y un monitor de cambios web que te dice qué ha cambiado. Elige el precio en la página de una tienda y también funciona como un sencillo rastreador de precios, con la cifra leída a la vista en la ventana emergente.
 
-Privacidad. RefreshWatch nunca nos envía nada; no tenemos servidores. Solo hace una petición de red en un caso: si añades un destino de alertas al móvil, envía tus alertas (el título de la página, la dirección y, si lo dejas activado, el texto que ha cambiado) a la dirección que hayas introducido, como tu webhook de Discord o tu tema de ntfy. A lo que recibe ese servicio se le aplica su propia política de privacidad. Elimina el destino y no se envía nada.
+Privacidad. RefreshWatch nunca nos envía nada; no tenemos servidores. Solo hace una petición de red en un caso: si añades un destino de alertas al móvil, envía tus alertas (el título de la página, la dirección y, si lo dejas activado, el texto que ha cambiado) a la dirección que hayas introducido, como tu webhook de Discord o tu tema de ntfy. A lo que recibe ese servicio se le aplica su propia política de privacidad. Elimina el destino y no se envía nada. Exportar tus reglas solo guarda un archivo en tu ordenador.
 
 Permisos, en pocas palabras:
 
@@ -35,7 +33,7 @@ Permisos, en pocas palabras:
 - Scripts: para leer el texto vigilado, usar el selector de elementos, pulsar el botón que elegiste y restaurar tu posición de desplazamiento, solo en los sitios que hayas permitido.
 - Offscreen: para reproducir el sonido de alerta.
 - Pestaña activa: para trabajar con la pestaña en la que estás cuando abres RefreshWatch.
-- El acceso a sitios es opcional y se pide de uno en uno. La recarga automática básica no necesita ninguno. RefreshWatch solo pide acceso a un sitio cuando activas la vigilancia, los clics, mantener la posición de desplazamiento o una regla guardada para ese sitio, o cuando añades un destino de alertas al móvil (pide solo esa dirección, como discord.com, para poder enviar a ella). Al instalarla no aparece ningún aviso de «leer todos tus datos».
+- El acceso a sitios es opcional y se pide de uno en uno. La recarga automática básica no necesita ninguno. RefreshWatch solo pide acceso a un sitio cuando activas la vigilancia, los clics, mantener la posición de desplazamiento o una regla guardada para ese sitio, o cuando añades un destino de alertas al móvil (pide solo esa dirección, como discord.com, para poder enviar a ella). Cuando eliminas una regla o cambias su sitio, RefreshWatch devuelve a Edge el acceso a ese sitio si nada más lo usa. Al instalarla no aparece ningún aviso de «leer todos tus datos».
 
 Conviene saber:
 

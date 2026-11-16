@@ -1,0 +1,43 @@
+Auto refresh any Edge tab on a timer, and get told the moment the page changes: on your desktop, or as a phone notification through an app you already use. RefreshWatch reloads the page for you, checks what you care about after each reload, and alerts you with a notification and a sound. There is no account, and nothing passes through our servers.
+
+Use it when you are waiting for something: a restock alert for sold-out sizes, a ticket drop, a visa appointment slot, a new job post, a lower price, or a dashboard that needs to stay current.
+
+Free, with no paid tier. Every feature here is free, with no limits on tabs or rules:
+
+- Refresh timer for any tab: presets of 5 s, 10 s, 30 s, 1 min, 5 min and 15 min, a custom interval from 1 second to 24 hours, or a random interval between two values. A countdown on the toolbar icon shows when the next reload comes.
+- Stop on your terms: after a number of refreshes, at a clock time, or as soon as the change you are watching for happens. When a watch matches, the popup says what happened, such as “In stock” appeared, Price now $119.00 or Stopped at 14:32, instead of a countdown.
+- Page monitor: compare the visible text of the whole page after each reload, or pick one element (a price, a seat map, a status line) and be alerted only when that part changes.
+- Keyword alert: get alerted when a word or phrase appears, such as "In stock", or when one disappears, such as "No appointments available". The desktop alert, the phone alert and the change log show the text around the keyword.
+- Price alert: watch a price and get told when it drops below your number, or any time it changes. RefreshWatch reads the price next to its currency sign, so a number like "Save 20%" is ignored, and it shows the price as written on the page, such as $119.00.
+- Ignore changing numbers, so clocks and counters don't trigger false alerts.
+- Phone alerts: get alerts on your phone through Discord, Slack, Telegram or ntfy, or any app that accepts a webhook. You paste in your own link and RefreshWatch sends the alert straight there. Check it with Send test.
+- Alerts your way: a desktop notification (click it to jump to the tab), one of five sounds with adjustable volume, bringing the tab to the front, and stopping the refresh.
+- Click after reload: click up to five buttons after each reload, such as "Next month" then "Show times", with a delay you choose, before the page is checked. You pick each button on the page.
+- Presets: one-click setups for restocks, appointment slots, ticket drops, price drops and job posts.
+- Saved rules: save a page as a rule (exact address, starts with, or wildcard) and monitoring starts on its own whenever you open a matching page. Edit, turn off or delete rules on the options page.
+- Keyboard shortcut: press Alt+Shift+R to start or stop refreshing the current tab. You can change the keys at edge://extensions/shortcuts.
+- Export and import: save your rules to a JSON file and load them again on another computer or after a reinstall. Phone alert destinations are never in the file. Imported rules for sites without access arrive switched off, and turning one on asks for that site.
+- Change log: the options page keeps the last 50 changes, with the time, the page and the text before and after, such as a price going from $148.00 to $119.00.
+- Hard refresh that skips the cache, refresh only while you are on another tab, and keep your scroll position after each auto reload.
+- Available in English, Arabic, German, Spanish, French, Japanese, Brazilian Portuguese, Simplified Chinese and Russian.
+
+If you were looking for an auto refresh extension that can also monitor a website for changes, this is one tool for both: a simple way to refresh a page automatically, and a website change monitor that tells you what changed. Pick the price on a shop page and it works as a simple price tracker too, with the number it read shown in the popup.
+
+Privacy. RefreshWatch never sends anything to us; we have no servers. It makes a network request in only one case: if you add a phone alert destination, it sends your alerts (the page title, address and, if you leave it on, the changed text) to the address you entered, such as your Discord webhook or ntfy topic. That service's own privacy policy applies to what it receives. Remove the destination and nothing is sent. Exporting your rules only saves a file on your computer.
+
+Permissions, in plain words:
+
+- Alarms: to time the refreshes, even when Edge puts the extension to sleep between them.
+- Storage: to keep your rules, settings and change log on your computer.
+- Notifications: to show the alert when a page changes.
+- Scripting: to read the watched text, run the element picker, click the button you picked and restore your scroll position, only on sites you have allowed.
+- Offscreen: to play the alert sound.
+- Active tab: to work with the tab you are on when you open RefreshWatch.
+- Site access is optional and asked for one site at a time. Plain auto refresh needs none. RefreshWatch asks for a site only when you turn on watching, clicking, keeping the scroll position, or a saved rule for that site, or when you add a phone alert destination (it asks for that one address, such as discord.com, so it can send to it). When you delete a rule or change its site, RefreshWatch gives that site's access back to Edge if nothing else uses it. Installing it shows no "read all your data" warning.
+
+Good to know:
+
+- Without site access, plain auto refresh can't tell when you leave the site, so it keeps refreshing that tab until you stop it.
+- Edge doesn't let extensions read or script edge:// pages or the Edge Web Store, so only auto refresh works there.
+- After RefreshWatch updates, running timers restart on open tabs that match a saved rule; other tabs need to be started again.
+- RefreshWatch watches pages in open tabs. It doesn't check pages in the cloud while Edge is closed, so leave Edge open on your computer while you wait.

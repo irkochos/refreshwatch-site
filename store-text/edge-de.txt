@@ -2,30 +2,28 @@ Jeden Edge-Tab per Timer automatisch aktualisieren und sofort erfahren, wenn sic
 
 Ideal, wenn du auf etwas wartest: ausverkaufte Größen, die wieder auf Lager sind, den Start eines Ticketverkaufs, einen freien Visumtermin, eine neue Stellenanzeige, einen niedrigeren Preis oder ein Dashboard, das aktuell bleiben muss.
 
-Neu in dieser Version:
-
-- Handy-Alarme: Erhalte Alarme auf dem Handy über Discord, Slack, Telegram oder ntfy oder über jede App, die einen Webhook annimmt. Du fügst deinen eigenen Link ein; RefreshWatch schickt den Alarm direkt dorthin. Kein Konto bei uns, und nichts läuft über unsere Server. Wir haben gar keine. Nutze es als Discord-Benachrichtigung auf deinem Server, als Telegram-Alarm in deinem eigenen Chat oder als ntfy-Push ganz ohne Anmeldung, und prüfe es mit „Test senden“.
-- Alarm bei Preissenkung: Beobachte einen Preis und erfahre, wenn er unter deinen Wert fällt oder sich in irgendeiner Weise ändert.
-- Nach dem Neuladen klicken: Bis zu fünf Schaltflächen nach jedem Neuladen anklicken, etwa „Nächster Monat“ und dann „Zeiten anzeigen“, bevor die Seite geprüft wird.
-- Vorlagen: Mit einem Klick eingerichtet für „Wieder auf Lager“, „Termin“, „Tickets“, „Preissenkung“ und „Stellenangebote“.
-
 Kostenlos, ohne Bezahlversion. Jede Funktion hier ist gratis, ohne Limit bei Tabs oder Regeln:
 
 - Aktualisierungs-Timer für jeden Tab: Vorgaben von 5 s, 10 s, 30 s, 1 Min., 5 Min. und 15 Min., ein eigenes Intervall von 1 Sekunde bis 24 Stunden oder ein zufälliges Intervall zwischen zwei Werten. Ein Countdown am Symbol in der Symbolleiste zeigt, wann das nächste Neuladen kommt.
-- Anhalten, wie du willst: nach einer bestimmten Zahl von Aktualisierungen, zu einer Uhrzeit oder sobald die Änderung eintritt, auf die du wartest.
+- Anhalten, wie du willst: nach einer bestimmten Zahl von Aktualisierungen, zu einer Uhrzeit oder sobald die Änderung eintritt, auf die du wartest. Wenn eine Beobachtung zutrifft, sagt das Popup statt eines Countdowns, was passiert ist, etwa „Auf Lager“ ist erschienen, Preis jetzt 119,00 € oder Angehalten um 14:32.
 - Seitenüberwachung: Vergleiche nach jedem Neuladen den sichtbaren Text der ganzen Seite, oder wähle ein Element (einen Preis, einen Sitzplan, eine Statuszeile) und werde nur benachrichtigt, wenn sich genau dieser Teil ändert.
-- Stichwort-Alarm: Werde benachrichtigt, wenn ein Wort oder eine Wortgruppe erscheint, etwa „Auf Lager“, oder wenn sie verschwindet, etwa „Keine Termine verfügbar“.
+- Stichwort-Alarm: Werde benachrichtigt, wenn ein Wort oder eine Wortgruppe erscheint, etwa „Auf Lager“, oder wenn sie verschwindet, etwa „Keine Termine verfügbar“. Die Desktop-Benachrichtigung, der Handy-Alarm und der Änderungsverlauf zeigen den Text rund um das Stichwort.
+- Alarm bei Preissenkung: Beobachte einen Preis und erfahre, wenn er unter deinen Wert fällt oder sich in irgendeiner Weise ändert. RefreshWatch liest den Preis direkt neben dem Währungszeichen, daher wird eine Zahl wie „20 % sparen“ ignoriert, und zeigt ihn so an, wie er auf der Seite steht, etwa 119,00 €.
 - Wechselnde Zahlen ignorieren, damit Uhren und Zähler keine Fehlalarme auslösen.
+- Handy-Alarme: Erhalte Alarme auf dem Handy über Discord, Slack, Telegram oder ntfy oder über jede App, die einen Webhook annimmt. Du fügst deinen eigenen Link ein, und RefreshWatch schickt den Alarm direkt dorthin. Prüfe es mit „Test senden“.
 - Alarme nach deinem Geschmack: eine Desktop-Benachrichtigung (ein Klick darauf springt zum Tab), einer von fünf Tönen mit einstellbarer Lautstärke, den Tab in den Vordergrund holen und das Neuladen beenden.
-- Nach dem Neuladen eine Schaltfläche klicken: Wähle eine Schaltfläche auf der Seite, und RefreshWatch klickt sie nach jedem Neuladen an, mit einer Verzögerung deiner Wahl.
+- Nach dem Neuladen klicken: Bis zu fünf Schaltflächen nach jedem Neuladen anklicken, etwa „Nächster Monat“ und dann „Zeiten anzeigen“, mit einer Verzögerung deiner Wahl, bevor die Seite geprüft wird. Du wählst jede Schaltfläche auf der Seite aus.
+- Vorlagen: Mit einem Klick eingerichtet für „Wieder auf Lager“, „Termin“, „Tickets“, „Preissenkung“ und „Stellenangebote“.
 - Gespeicherte Regeln: Speichere eine Seite als Regel (Exakte URL, Beginnt mit oder Platzhalter), und die Überwachung startet von selbst, sobald du eine passende Seite öffnest. Regeln bearbeitest, deaktivierst oder löschst du auf der Optionsseite.
+- Tastenkürzel: Mit Alt+Shift+R startest oder beendest du das Neuladen im aktuellen Tab. Die Tasten änderst du unter edge://extensions/shortcuts.
+- Export und Import: Speichere deine Regeln in einer JSON-Datei und lade sie auf einem anderen Computer oder nach einer Neuinstallation wieder. Ziele für Handy-Alarme sind nie in der Datei. Importierte Regeln für Websites ohne Zugriff kommen ausgeschaltet an, und beim Einschalten wird nach dieser Website gefragt.
 - Änderungsverlauf: Die Optionsseite bewahrt die letzten 50 Änderungen auf, mit Uhrzeit, Seite und dem Text vorher und nachher, etwa ein Preis, der von 148,00 € auf 119,00 € fällt.
 - Hartes Neuladen ohne Cache, nur neu laden, während du auf einem anderen Tab bist, und die Scrollposition nach jedem automatischen Neuladen beibehalten.
 - Verfügbar auf Englisch, Arabisch, Deutsch, Spanisch, Französisch, Japanisch, brasilianischem Portugiesisch, vereinfachtem Chinesisch und Russisch.
 
 Wenn du eine Erweiterung suchst, mit der du Seiten automatisch aktualisieren und zugleich Websites auf Änderungen überwachen kannst, bekommst du hier beides in einem Werkzeug: eine einfache Möglichkeit, eine Seite automatisch neu zu laden, und eine Überwachung von Seitenänderungen, die dir zeigt, was sich geändert hat. Wähle den Preis auf einer Shopseite, und es arbeitet auch als einfacher Preistracker, mit der gelesenen Zahl im Popup.
 
-Datenschutz. RefreshWatch sendet nie etwas an uns; wir haben keine Server. Eine Netzwerkanfrage stellt es nur in einem einzigen Fall: Wenn du ein Ziel für Handy-Alarme hinzufügst, sendet es deine Alarme (Seitentitel, Adresse und, wenn du die Option eingeschaltet lässt, den geänderten Text) an die Adresse, die du eingegeben hast, etwa deinen Discord-Webhook oder dein ntfy-Topic. Für das, was dieser Dienst empfängt, gilt seine eigene Datenschutzerklärung. Entferne das Ziel, und es wird nichts gesendet.
+Datenschutz. RefreshWatch sendet nie etwas an uns; wir haben keine Server. Eine Netzwerkanfrage stellt es nur in einem einzigen Fall: Wenn du ein Ziel für Handy-Alarme hinzufügst, sendet es deine Alarme (Seitentitel, Adresse und, wenn du die Option eingeschaltet lässt, den geänderten Text) an die Adresse, die du eingegeben hast, etwa deinen Discord-Webhook oder dein ntfy-Topic. Für das, was dieser Dienst empfängt, gilt seine eigene Datenschutzerklärung. Entferne das Ziel, und es wird nichts gesendet. Das Exportieren deiner Regeln speichert nur eine Datei auf deinem Computer.
 
 Berechtigungen, einfach erklärt:
 
@@ -35,7 +33,7 @@ Berechtigungen, einfach erklärt:
 - Skripte: um den beobachteten Text zu lesen, die Elementauswahl auszuführen, die gewählte Schaltfläche anzuklicken und deine Scrollposition wiederherzustellen, nur auf Websites, die du erlaubt hast.
 - Offscreen: um den Alarmton abzuspielen.
 - Aktiver Tab: um mit dem Tab zu arbeiten, auf dem du gerade bist, wenn du RefreshWatch öffnest.
-- Websitezugriff ist optional und wird immer nur für eine Website erfragt. Einfaches automatisches Neuladen braucht keinen. RefreshWatch fragt nur dann nach einer Website, wenn du für sie das Beobachten, das Klicken, das Beibehalten der Scrollposition oder eine gespeicherte Regel einschaltest, oder wenn du ein Ziel für Handy-Alarme hinzufügst (dann fragt es nur nach dieser einen Adresse, etwa discord.com, damit es dorthin senden kann). Bei der Installation erscheint keine Warnung, dass die Erweiterung all deine Daten lesen kann.
+- Websitezugriff ist optional und wird immer nur für eine Website erfragt. Einfaches automatisches Neuladen braucht keinen. RefreshWatch fragt nur dann nach einer Website, wenn du für sie das Beobachten, das Klicken, das Beibehalten der Scrollposition oder eine gespeicherte Regel einschaltest, oder wenn du ein Ziel für Handy-Alarme hinzufügst (dann fragt es nur nach dieser einen Adresse, etwa discord.com, damit es dorthin senden kann). Wenn du eine Regel löschst oder ihre Website änderst, gibt RefreshWatch den Zugriff auf diese Website an Edge zurück, sofern ihn nichts anderes nutzt. Bei der Installation erscheint keine Warnung, dass die Erweiterung all deine Daten lesen kann.
 
 Gut zu wissen:
 
