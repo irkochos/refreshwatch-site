@@ -15,7 +15,7 @@ Grátis, sem plano pago. Todos os recursos abaixo são gratuitos, sem limite de 
 - Clicar após recarregar: clique em até cinco botões depois de cada recarga, como "Próximo mês" e depois "Ver horários", com o atraso que você escolher, antes de a página ser conferida. Você escolhe cada botão na própria página.
 - Predefinições: configuração com um clique para "Reposição", "Consulta", "Ingressos", "Queda de preço" e "Vagas de emprego".
 - Regras salvas: salve uma página como regra (URL exata, Começa com ou Curinga) e o monitoramento começa sozinho sempre que você abrir uma página correspondente. Edite, desative ou exclua regras na página de opções.
-- Atalho de teclado: pressione Alt+Shift+R para iniciar ou parar a atualização da aba atual. Você pode mudar as teclas em edge://extensions/shortcuts.
+- Atalho de teclado: há um atalho de teclado para iniciar ou parar a atualização da aba atual. Você o define ou altera em edge://extensions/shortcuts.
 - Exportar e importar: salve suas regras em um arquivo JSON e carregue-as de novo em outro computador ou depois de reinstalar. Os destinos de alertas no celular nunca vão no arquivo. As regras importadas de sites sem acesso chegam desativadas, e ao ativar uma delas o site é pedido.
 - Histórico de mudanças: a página de opções guarda as últimas 50 mudanças, com o horário, a página e o texto de antes e de depois, como um preço que passou de R$ 148,00 para R$ 119,00.
 - Atualização forçada que ignora o cache, atualizar só enquanto você está em outra aba e manter a posição de rolagem depois de cada recarga automática.

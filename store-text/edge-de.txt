@@ -15,7 +15,7 @@ Kostenlos, ohne Bezahlversion. Jede Funktion hier ist gratis, ohne Limit bei Tab
 - Nach dem Neuladen klicken: Bis zu fünf Schaltflächen nach jedem Neuladen anklicken, etwa „Nächster Monat“ und dann „Zeiten anzeigen“, mit einer Verzögerung deiner Wahl, bevor die Seite geprüft wird. Du wählst jede Schaltfläche auf der Seite aus.
 - Vorlagen: Mit einem Klick eingerichtet für „Wieder auf Lager“, „Termin“, „Tickets“, „Preissenkung“ und „Stellenangebote“.
 - Gespeicherte Regeln: Speichere eine Seite als Regel (Exakte URL, Beginnt mit oder Platzhalter), und die Überwachung startet von selbst, sobald du eine passende Seite öffnest. Regeln bearbeitest, deaktivierst oder löschst du auf der Optionsseite.
-- Tastenkürzel: Mit Alt+Shift+R startest oder beendest du das Neuladen im aktuellen Tab. Die Tasten änderst du unter edge://extensions/shortcuts.
+- Tastenkürzel: Es gibt ein Tastenkürzel, um das Neuladen im aktuellen Tab zu starten oder zu beenden. Du legst es unter edge://extensions/shortcuts fest oder änderst es dort.
 - Export und Import: Speichere deine Regeln in einer JSON-Datei und lade sie auf einem anderen Computer oder nach einer Neuinstallation wieder. Ziele für Handy-Alarme sind nie in der Datei. Importierte Regeln für Websites ohne Zugriff kommen ausgeschaltet an, und beim Einschalten wird nach dieser Website gefragt.
 - Änderungsverlauf: Die Optionsseite bewahrt die letzten 50 Änderungen auf, mit Uhrzeit, Seite und dem Text vorher und nachher, etwa ein Preis, der von 148,00 € auf 119,00 € fällt.
 - Hartes Neuladen ohne Cache, nur neu laden, während du auf einem anderen Tab bist, und die Scrollposition nach jedem automatischen Neuladen beibehalten.

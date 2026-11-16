@@ -15,7 +15,7 @@ Gratuit, sans version payante. Toutes les fonctions ci-dessous sont gratuites, s
 - Cliquer après le rechargement : cliquez jusqu'à cinq boutons après chaque rechargement, par exemple « Mois suivant » puis « Voir les horaires », avec le délai de votre choix, avant de vérifier la page. Vous choisissez chaque bouton sur la page.
 - Préréglages : configuration en un clic pour « Retour en stock », « Rendez-vous », « Billets », « Baisse de prix » et « Offres d'emploi ».
 - Règles enregistrées : enregistrez une page comme règle (URL exacte, Commence par ou Caractère générique) et la surveillance démarre toute seule dès que vous ouvrez une page correspondante. Modifiez, désactivez ou supprimez vos règles sur la page des options.
-- Raccourci clavier : appuyez sur Alt+Shift+R pour démarrer ou arrêter l'actualisation de l'onglet actuel. Vous pouvez changer les touches sur edge://extensions/shortcuts.
+- Raccourci clavier : un raccourci clavier permet de démarrer ou d'arrêter l'actualisation de l'onglet actuel. Vous le définissez ou le modifiez sur edge://extensions/shortcuts.
 - Export et import : enregistrez vos règles dans un fichier JSON et rechargez-les sur un autre ordinateur ou après une réinstallation. Les destinations d'alertes sur mobile ne figurent jamais dans le fichier. Les règles importées pour des sites sans accès arrivent désactivées, et en activer une demande l'accès à ce site.
 - Journal des changements : la page des options conserve les 50 derniers changements, avec l'heure, la page et le texte avant et après, par exemple un prix qui passe de 148,00 € à 119,00 €.
 - Actualisation forcée sans cache, actualisation uniquement quand vous êtes sur un autre onglet, et position de défilement conservée après chaque rechargement automatique.

@@ -15,7 +15,7 @@ Gratis, sin versión de pago. Todas estas funciones son gratuitas, sin límite d
 - Hacer clic tras recargar: pulsa hasta cinco botones después de cada recarga, como «Mes siguiente» y luego «Ver horarios», con el retardo que tú decidas, antes de comprobar la página. Eliges cada botón en la propia página.
 - Ajustes rápidos: configuraciones de un clic para «Reposición», «Cita», «Entradas», «Bajada de precio» y «Ofertas de empleo».
 - Reglas guardadas: guarda una página como regla (URL exacta, Empieza por o Comodín) y la vigilancia se inicia sola cada vez que abras una página que coincida. Edita, desactiva o elimina reglas en la página de opciones.
-- Atajo de teclado: pulsa Alt+Shift+R para iniciar o detener la recarga de la pestaña actual. Puedes cambiar las teclas en edge://extensions/shortcuts.
+- Atajo de teclado: hay un atajo de teclado para iniciar o detener la recarga de la pestaña actual. Lo defines o lo cambias en edge://extensions/shortcuts.
 - Exportar e importar: guarda tus reglas en un archivo JSON y vuelve a cargarlas en otro ordenador o tras reinstalar. Los destinos de alertas al móvil nunca van en el archivo. Las reglas importadas de sitios sin acceso llegan desactivadas, y al activar una se te pide ese sitio.
 - Registro de cambios: la página de opciones guarda los últimos 50 cambios, con la hora, la página y el texto de antes y de después, como un precio que pasa de 148,00 € a 119,00 €.
 - Recarga forzada sin caché, recargar solo mientras estás en otra pestaña y mantener la posición de desplazamiento tras cada recarga automática.
