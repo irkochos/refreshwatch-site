@@ -179,6 +179,10 @@ code { font-family: var(--font-code); font-size: 0.9em; background: var(--accent
 .free-table td.yes::before { content: ""; display: inline-block; width: 9px; height: 9px; margin-inline-end: 8px; border-radius: 50%; background: var(--accent); vertical-align: 0.05em; }
 .fine { margin-top: 18px; font-size: 0.9rem; color: var(--muted); max-width: var(--measure); }
 
+/* A short question after the privacy band (cloud checks demand test): a smaller heading, no extra gap below. */
+.ask { padding-block-end: 0; }
+.ask h2 { font-size: clamp(1.4rem, 1.2rem + 0.9vw, 1.9rem); }
+
 .privacy-band { background: var(--night); color: var(--night-text); }
 .privacy-band h2 { max-width: 16ch; }
 .privacy-band .shell { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(32px, 6vw, 80px); align-items: start; }
